@@ -6,7 +6,7 @@
 /*   By: sael-atr <sael-atr@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 19:42:55 by sael-atr          #+#    #+#             */
-/*   Updated: 2026/11/14 20:16:18 by sael-atr         ###   ########.fr       */
+/*   Updated: 2026/11/16 18:07:26 by sael-atr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,11 @@
 
 void    ft_putnbr(long nb , int *total)
 {
+    if (nb < 0)
+    {
+        nb *= -1;
+        write(1 , "-" , 1);
+    }
     if (nb < 10)
     {
         ft_putchar(nb + '0' , total);
